@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zad2walid", "zad2walid\zad2walid.csproj", "{F10C8676-CBEE-4E84-A70D-6EE7732EFFCD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zad3walid", "zad3walid\zad3walid.csproj", "{9B9DE40A-DFBC-47B4-970A-10B2583866BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zad4walid", "zad4walid\zad4walid.csproj", "{1CDFC01A-BAC9-4746-9669-274AF3C6FEF7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F10C8676-CBEE-4E84-A70D-6EE7732EFFCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F10C8676-CBEE-4E84-A70D-6EE7732EFFCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F10C8676-CBEE-4E84-A70D-6EE7732EFFCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F10C8676-CBEE-4E84-A70D-6EE7732EFFCD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B9DE40A-DFBC-47B4-970A-10B2583866BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B9DE40A-DFBC-47B4-970A-10B2583866BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B9DE40A-DFBC-47B4-970A-10B2583866BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B9DE40A-DFBC-47B4-970A-10B2583866BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CDFC01A-BAC9-4746-9669-274AF3C6FEF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CDFC01A-BAC9-4746-9669-274AF3C6FEF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CDFC01A-BAC9-4746-9669-274AF3C6FEF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CDFC01A-BAC9-4746-9669-274AF3C6FEF7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0408D519-662B-4E9E-968F-7574AE3B13C6}
+	EndGlobalSection
+EndGlobal

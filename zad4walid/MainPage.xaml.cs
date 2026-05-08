@@ -177,3 +177,46 @@
 
     }
 }
+/*
+******************************************************************************** 
+nazwa           ValidateRegistrationForm
+
+
+opis            funkcja która zbiera listę niepoprawności w formularzu
+
+parametry       object sender , textchangedeventargs e
+
+opis            sender: obiekt który wywołał zdarzenie ; e: informacje o zdarzeniu
+
+zwracany typ    List<string>
+***********************************************************************************
+nazwa           IsPasswordStrong
+
+
+opis            funkcja obsługująca zdarzenie kliknięcia przycisku zalogowania
+                wyświetlając komunikat
+
+parametry       string password
+
+opis            hasło w postaci tekstu
+
+ zwracany typ    bool
+ ***********************************************************************************
+nazwa           OnRegisterClicked
+
+
+opis            funkcja zmieniająca kolor i dostępność do przycisku zalogowania
+                jeśli hasło bądź email są napisane niepoprawnie
+
+parametry       object sender, eventargs e
+ 
+opis            sender: obiekt który wywołał zdarzenie ; e: informacje o zdarzeniu
+
+zwracany typ    brak
+ 
+ 
+ 
+ 
+ 
+ 
+ */

@@ -1,5 +1,5 @@
 ﻿using System;
-using Microsoft.Maui.Graphics;
+
 namespace zad2walid
 {
     public partial class MainPage : ContentPage
@@ -80,3 +80,60 @@ namespace zad2walid
         }
     }
 }
+
+
+/*
+******************************************************************************** 
+nazwa           OnPasswordTextChanged
+
+
+opis            funkcja która sprawdza czy hasło spełnia 
+                wszystkie potrzebne warunki w momencie zmiany pola edycji 
+
+parametry       object sender , textchangedeventargs e
+
+opis            sender: obiekt który wywołał zdarzenie ; e: informacje o zdarzeniu
+
+zwracany typ    brak
+
+***********************************************************************************
+nazwa           OnEmailTextChanged
+
+
+opis            funkcja która sprawdza czy email spełnia 
+                wszystkie potrzebne warunki w momencie zmiany pola edycji 
+
+parametry       object sender , textchangedeventargs e
+
+opis            sender: obiekt który wywołał zdarzenie ; e: informacje o zdarzeniu
+
+zwracany typ    brak
+***********************************************************************************
+nazwa           OnLoginClicked
+
+
+opis            funkcja obsługująca zdarzenie kliknięcia przycisku zalogowania
+                wyświetlając komunikat
+
+parametry       object sender , eventargs e
+
+opis            sender: obiekt który wywołał zdarzenie ; e: informacje o zdarzeniu
+
+ zwracany typ    brak
+ ***********************************************************************************
+nazwa           UpdateButtonColor
+
+
+opis            funkcja zmieniająca kolor i dostępność do przycisku zalogowania
+                jeśli hasło bądź email są napisane niepoprawnie
+
+parametry       brak
+ 
+zwracany typ    brak
+ 
+ 
+ 
+ 
+ 
+ 
+ */

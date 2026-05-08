@@ -136,3 +136,57 @@ namespace zad3walid
         }
     }
 
+/*
+******************************************************************************** 
+nazwa           OnAttachedTo
+
+
+opis            funkcja wywoływana w momencie podłączenia pod kontrolkę
+
+parametry       Entry entry
+
+opis            entry: obiekt w xaml do którego podłączamy zdarzenie
+
+zwracany typ    brak
+
+***********************************************************************************
+nazwa           OnDetachingFrom
+
+
+opis            funkcja wywoływana w momencie odłączenia od kontrolki
+
+parametry       Entry entry
+
+opis            entry: obiekt w xaml do którego podłączamy zdarzenie
+
+zwracany typ    brak
+***********************************************************************************
+nazwa           OnEntryTextChanged
+
+
+opis            funkcja która aktualizuje kolor etykiety w czasie rzeczywistym 
+                na podstawie siły hasła
+
+parametry       object sender , TextChangedEventArgs e
+
+opis            sender: obiekt który wywołał zdarzenie ; e: informacje o zdarzeniu
+
+ zwracany typ    brak
+ ***********************************************************************************
+nazwa           EvaluatePasswordStrength
+
+
+opis            funkcja oseniająca siłę hasła
+
+parametry       string password
+
+opis            hasło w postaci tekstu
+ 
+zwracany typ    string
+ 
+ 
+ 
+ 
+ 
+ 
+ */
